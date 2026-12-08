@@ -1,0 +1,191 @@
+{
+  "sources": {
+    "tasks": "my-paper/tables/supp_task_taxonomy.tex",
+    "trajectories": "my-paper/images/TouchAtlas.pdf, panel b",
+    "outcomes": "my-paper/images/TouchAtlas.pdf, panel c"
+  },
+  "families": [
+    {
+      "name": "Handling",
+      "color": "#4d88a7",
+      "behaviors": [
+        {
+          "name": "Gentle grasping",
+          "tasks": 9,
+          "trajectories": 2404
+        },
+        {
+          "name": "Regular grasping",
+          "tasks": 7,
+          "trajectories": 700
+        },
+        {
+          "name": "Single-item extraction",
+          "tasks": 3,
+          "trajectories": 650
+        },
+        {
+          "name": "Reorientation",
+          "tasks": 4,
+          "trajectories": 1196
+        },
+        {
+          "name": "Placement",
+          "tasks": 4,
+          "trajectories": 1191
+        }
+      ]
+    },
+    {
+      "name": "Assembly",
+      "color": "#559983",
+      "behaviors": [
+        {
+          "name": "Peg insertion",
+          "tasks": 6,
+          "trajectories": 2008
+        },
+        {
+          "name": "Shaft fitting",
+          "tasks": 2,
+          "trajectories": 800
+        },
+        {
+          "name": "Connector insertion",
+          "tasks": 6,
+          "trajectories": 2138
+        },
+        {
+          "name": "Press fitting",
+          "tasks": 5,
+          "trajectories": 1824
+        },
+        {
+          "name": "Threading & routing",
+          "tasks": 2,
+          "trajectories": 688
+        },
+        {
+          "name": "Screwing & unscrewing",
+          "tasks": 4,
+          "trajectories": 1529
+        },
+        {
+          "name": "Pull-out",
+          "tasks": 3,
+          "trajectories": 650
+        },
+        {
+          "name": "Peeling off",
+          "tasks": 4,
+          "trajectories": 1038
+        }
+      ]
+    },
+    {
+      "name": "Operating",
+      "color": "#c89c4c",
+      "behaviors": [
+        {
+          "name": "Pressing",
+          "tasks": 4,
+          "trajectories": 1415
+        },
+        {
+          "name": "Pulling",
+          "tasks": 3,
+          "trajectories": 1049
+        },
+        {
+          "name": "Guided sliding",
+          "tasks": 4,
+          "trajectories": 1513
+        },
+        {
+          "name": "Rotary adjustment",
+          "tasks": 4,
+          "trajectories": 1500
+        }
+      ]
+    },
+    {
+      "name": "Surfacework",
+      "color": "#b87583",
+      "behaviors": [
+        {
+          "name": "Planar wiping",
+          "tasks": 3,
+          "trajectories": 1140
+        },
+        {
+          "name": "Curved-surface wiping",
+          "tasks": 4,
+          "trajectories": 1350
+        },
+        {
+          "name": "Writing & overwriting",
+          "tasks": 3,
+          "trajectories": 973
+        },
+        {
+          "name": "Rolling",
+          "tasks": 3,
+          "trajectories": 866
+        }
+      ]
+    },
+    {
+      "name": "Processing",
+      "color": "#9180b1",
+      "behaviors": [
+        {
+          "name": "Slicing",
+          "tasks": 5,
+          "trajectories": 1600
+        },
+        {
+          "name": "Peeling",
+          "tasks": 5,
+          "trajectories": 1600
+        },
+        {
+          "name": "Grinding & stirring",
+          "tasks": 3,
+          "trajectories": 849
+        },
+        {
+          "name": "Squeeze transfer",
+          "tasks": 2,
+          "trajectories": 800
+        },
+        {
+          "name": "Pouring",
+          "tasks": 3,
+          "trajectories": 610
+        }
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Success",
+      "value": 66.94,
+      "color": "#62a6b2"
+    },
+    {
+      "name": "Recovery",
+      "value": 20.06,
+      "color": "#9ac5bc"
+    },
+    {
+      "name": "Partial success",
+      "value": 5.48,
+      "color": "#c7bba8"
+    },
+    {
+      "name": "Failure",
+      "value": 7.52,
+      "color": "#8b91a1"
+    }
+  ]
+}

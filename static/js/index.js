@@ -1286,7 +1286,9 @@ function setupEnhancedTables() {
       }
     });
 
-    const headerCells = Array.from(table.querySelectorAll("thead tr:last-child th"));
+    const lastHeaderCells = Array.from(table.querySelectorAll("thead tr:last-child th"));
+    const spanningHeaderCells = Array.from(table.querySelectorAll("thead tr:not(:last-child) th[rowspan]"));
+    const headerCells = [...spanningHeaderCells, ...lastHeaderCells];
     headerCells.forEach((_, columnIndex) => {
       if (columnIndex === 0) {
         return;
@@ -1297,11 +1299,13 @@ function setupEnhancedTables() {
       if (columnCells.length === 0) {
         return;
       }
-      const bestValue = Math.max(...columnCells.map((cell) => Number.parseFloat(cell.dataset.value)));
+      const lowerIsBetter = headerCells[columnIndex].dataset.order === "asc";
+      const rankedValues = [...new Set(columnCells.map(cell => Number.parseFloat(cell.dataset.value)))].sort((a, b) => lowerIsBetter ? a - b : b - a);
       columnCells.forEach((cell) => {
-        if (Number.parseFloat(cell.dataset.value) === bestValue) {
-          cell.classList.add("is-best");
-        }
+        const rank = rankedValues.indexOf(Number.parseFloat(cell.dataset.value));
+        cell.classList.remove("is-best", "is-second", "is-third");
+        cell.classList.toggle("is-best-value", rank === 0 && table.classList.contains("chapter-results-table"));
+        if (rank < 3 && !table.classList.contains("chapter-results-table")) cell.classList.add(["is-best", "is-second", "is-third"][rank]);
       });
     });
 

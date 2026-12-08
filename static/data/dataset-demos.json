@@ -1,0 +1,218 @@
+[
+  {
+    "id": "within-01",
+    "group": "within",
+    "tag": "Two-pin plug insertion",
+    "title": "Nominal execution",
+    "duration": 21.0,
+    "action_duration": 20.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "within-02",
+    "group": "within",
+    "tag": "Two-pin plug insertion",
+    "title": "Edge grasp",
+    "duration": 17.9,
+    "action_duration": 16.9,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "within-03",
+    "group": "within",
+    "tag": "Two-pin plug insertion",
+    "title": "Abrupt force increase",
+    "duration": 17.5,
+    "action_duration": 16.5,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "within-04",
+    "group": "within",
+    "tag": "Two-pin plug insertion",
+    "title": "Fast execution",
+    "duration": 12.0,
+    "action_duration": 11.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "within-05",
+    "group": "within",
+    "tag": "Two-pin plug insertion",
+    "title": "Slip & recovery",
+    "duration": 24.0,
+    "action_duration": 23.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-06",
+    "group": "cross",
+    "tag": "Insertion",
+    "title": "USB",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-07",
+    "group": "cross",
+    "tag": "Insertion",
+    "title": "Two-pin plug",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-08",
+    "group": "cross",
+    "tag": "Insertion",
+    "title": "Three-pin plug",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-09",
+    "group": "cross",
+    "tag": "Insertion",
+    "title": "HDMI",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-10",
+    "group": "cross",
+    "tag": "Rotation",
+    "title": "Valve",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-11",
+    "group": "cross",
+    "tag": "Rotation",
+    "title": "Light bulb",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-12",
+    "group": "cross",
+    "tag": "Rotation",
+    "title": "Nut",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-13",
+    "group": "cross",
+    "tag": "Rotation",
+    "title": "Key",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-14",
+    "group": "cross",
+    "tag": "Rotation",
+    "title": "Rubik’s cube",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-15",
+    "group": "cross",
+    "tag": "Pressing",
+    "title": "Stamping",
+    "duration": 7.633008,
+    "action_duration": 6.633008,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-16",
+    "group": "cross",
+    "tag": "Pressing",
+    "title": "Battery installation",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-17",
+    "group": "cross",
+    "tag": "Pressing",
+    "title": "Stapling",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "cross-18",
+    "group": "cross",
+    "tag": "Pressing",
+    "title": "Button pressing",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "outcome-19",
+    "group": "outcome",
+    "tag": "Failure",
+    "title": "Potato chip grasping",
+    "duration": 8.0,
+    "version": "burned-badges-wide-20261206",
+    "action_duration": 7.0
+  },
+  {
+    "id": "outcome-20",
+    "group": "outcome",
+    "tag": "Failure",
+    "title": "Cherry tomato grasping",
+    "duration": 8.0,
+    "version": "burned-badges-wide-20261206",
+    "action_duration": 7.0
+  },
+  {
+    "id": "outcome-21",
+    "group": "outcome",
+    "tag": "Partial Success",
+    "title": "Snap-fit assembly",
+    "duration": 8.0,
+    "version": "burned-badges-wide-20261206",
+    "action_duration": 7.0
+  },
+  {
+    "id": "outcome-22",
+    "group": "outcome",
+    "tag": "Partial Success",
+    "title": "USB insertion",
+    "duration": 8.0,
+    "action_duration": 7.0,
+    "version": "burned-badges-wide-20261206"
+  },
+  {
+    "id": "outcome-23",
+    "group": "outcome",
+    "tag": "Recovery",
+    "title": "Cucumber peeling",
+    "duration": 16.4,
+    "version": "burned-badges-wide-20261206",
+    "action_duration": 15.4
+  },
+  {
+    "id": "outcome-24",
+    "group": "outcome",
+    "tag": "Recovery",
+    "title": "Cucumber slicing",
+    "duration": 18.0,
+    "version": "burned-badges-wide-20261206",
+    "action_duration": 17.0
+  }
+]

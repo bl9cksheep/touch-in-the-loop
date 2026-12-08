@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Gear assembly",
+    "slug": "gear-assembly",
+    "speed": 1.0,
+    "output": "static/videos/real-world/gear-assembly.mp4",
+    "poster": "static/images/video-posters/real-world/gear-assembly.jpg"
+  },
+  {
+    "label": "Cucumber peeling",
+    "slug": "cucumber-peeling",
+    "speed": 1.0,
+    "output": "static/videos/real-world/cucumber-peeling.mp4",
+    "poster": "static/images/video-posters/real-world/cucumber-peeling.jpg"
+  },
+  {
+    "label": "Vase wiping",
+    "slug": "vase-wiping",
+    "speed": 1.5,
+    "output": "static/videos/real-world/vase-wiping.mp4",
+    "poster": "static/images/video-posters/real-world/vase-wiping.jpg"
+  },
+  {
+    "label": "Fruit grasping",
+    "slug": "fruit-grasping",
+    "speed": 2.0,
+    "output": "static/videos/real-world/fruit-grasping.mp4",
+    "poster": "static/images/video-posters/real-world/fruit-grasping.jpg"
+  },
+  {
+    "label": "USB insertion",
+    "slug": "usb-insertion",
+    "speed": 1.0,
+    "output": "static/videos/real-world/usb-insertion.mp4",
+    "poster": "static/images/video-posters/real-world/usb-insertion.jpg"
+  },
+  {
+    "label": "Brush writing",
+    "slug": "brush-writing",
+    "speed": 2.0,
+    "output": "static/videos/real-world/brush-writing.mp4",
+    "poster": "static/images/video-posters/real-world/brush-writing.jpg"
+  },
+  {
+    "label": "Bottle uprighting",
+    "slug": "bottle-uprighting",
+    "speed": 1.0,
+    "output": "static/videos/real-world/bottle-uprighting.mp4",
+    "poster": "static/images/video-posters/real-world/bottle-uprighting.jpg"
+  },
+  {
+    "label": "Snap-fit assembly",
+    "slug": "snap-fit-assembly",
+    "speed": 1.0,
+    "output": "static/videos/real-world/snap-fit-assembly.mp4",
+    "poster": "static/images/video-posters/real-world/snap-fit-assembly.jpg"
+  }
+]
