@@ -659,3 +659,5 @@ html[data-theme="dark"] #contact{--chapter-bg:#1c2926}
 .contact-signature{grid-column:2;grid-row:1/3;display:block;width:100%;height:auto;align-self:center}
 html[data-theme="dark"] .contact-signature{filter:invert(1)}
 @media(max-width:760px){#contact{grid-template-columns:minmax(0,1fr);gap:0}.contact-signature{grid-column:1;grid-row:auto;width:min(100%,520px);justify-self:center;margin-top:28px}}
+
+@media(min-width:761px){.contact-signature{transform:translateX(-24px)}}
