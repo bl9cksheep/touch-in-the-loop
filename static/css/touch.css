@@ -638,3 +638,13 @@ html[data-theme="dark"] #figure-dialog>img{filter:brightness(.86)}
 .footer-project{display:flex;align-items:center;gap:12px;min-width:0}
 .touch-footer{align-items:center}
 @media(max-width:760px){.touch-footer{align-items:flex-start}}
+
+#contact{--chapter-bg:#edf3f0}
+html[data-theme="dark"] #contact{--chapter-bg:#1c2926}
+.contact-details{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin-top:24px}
+.contact-name{font-size:22px;font-weight:650;margin:0 0 10px;color:var(--text)}
+.contact-details a{display:inline-flex;align-items:center;gap:12px;font-size:20px;color:var(--accent);max-width:100%}
+.contact-details a svg{width:24px;height:24px;flex-shrink:0}
+.contact-details a span{overflow-wrap:anywhere;min-width:0}
+.contact-details a:hover span{text-decoration:underline}
+@media(max-width:760px){.contact-details a{font-size:18px}}
