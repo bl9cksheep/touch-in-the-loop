@@ -648,3 +648,6 @@ html[data-theme="dark"] #contact{--chapter-bg:#1c2926}
 .contact-details a span{overflow-wrap:anywhere;min-width:0}
 .contact-details a:hover span{text-decoration:underline}
 @media(max-width:760px){.contact-details a{font-size:18px}}
+
+.touch-footer{display:grid;grid-template-columns:minmax(0,1fr) 36px auto;column-gap:28px;align-items:center}
+@media(max-width:760px){.touch-footer{grid-template-columns:36px minmax(0,1fr);gap:16px}.touch-footer .footer-project{grid-column:1/-1}.touch-footer .footer-links{min-width:0}}
