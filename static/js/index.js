@@ -1453,5 +1453,5 @@ window.ProjectPage = {
   setupReferenceSidebar
 };
 
-setupThemeToggle({storageKey:"touch-in-the-loop-theme"});
+setupThemeToggle({storageKey:"touch-in-the-loop-theme",defaultMode:"light"});
 setupEnhancedTables();
