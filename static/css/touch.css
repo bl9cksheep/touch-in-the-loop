@@ -661,3 +661,8 @@ html[data-theme="dark"] .contact-signature{filter:invert(1)}
 @media(max-width:760px){#contact{grid-template-columns:minmax(0,1fr);gap:0}.contact-signature{grid-column:1;grid-row:auto;width:min(100%,520px);justify-self:center;margin-top:28px}}
 
 @media(min-width:761px){.contact-signature{transform:translateX(calc(-36px - 24pt)) scale(1.157625)}}
+
+/* Keep the overview player's native controls visible. */
+#project-video video::-webkit-media-controls{opacity:1!important;pointer-events:auto!important}
+#project-video video::-webkit-media-controls-panel{opacity:1!important;display:flex!important}
+#project-video video::-webkit-media-controls-enclosure{opacity:1!important;visibility:visible!important}
