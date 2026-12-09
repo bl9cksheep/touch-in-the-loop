@@ -660,4 +660,4 @@ html[data-theme="dark"] #contact{--chapter-bg:#1c2926}
 html[data-theme="dark"] .contact-signature{filter:invert(1)}
 @media(max-width:760px){#contact{grid-template-columns:minmax(0,1fr);gap:0}.contact-signature{grid-column:1;grid-row:auto;width:min(100%,520px);justify-self:center;margin-top:28px}}
 
-@media(min-width:761px){.contact-signature{transform:translateX(calc(-36px - 14pt)) scale(1.1025)}}
+@media(min-width:761px){.contact-signature{transform:translateX(calc(-36px - 24pt)) scale(1.157625)}}
