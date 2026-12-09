@@ -634,3 +634,7 @@ html[data-theme="dark"] #figure-dialog>img{filter:brightness(.86)}
 .contact-email:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .footer-links{display:flex;align-items:center;gap:16px;flex-shrink:0}
 @media(max-width:760px){.page-nav .contact-email{margin-left:auto}.footer-links{flex-wrap:wrap}}
+
+.footer-project{display:flex;align-items:center;gap:12px;min-width:0}
+.touch-footer{align-items:center}
+@media(max-width:760px){.touch-footer{align-items:flex-start}}
