@@ -28,7 +28,7 @@
 @media(max-width:760px){.institution-logos{gap:20px 24px;padding:20px 16px}.institution-logo{flex-basis:125px}.institution-logo-casia{flex-basis:220px}}
 
 .resource-links{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:14px;margin:28px auto 0}
-.resource-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border:1.5px solid transparent;border-radius:999px;background:#246369;color:#fff;font-size:19px;font-weight:500;line-height:1.4;min-width:135px}
+.resource-link{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 22px;border:1.5px solid transparent;border-radius:999px;background:#246369;color:#fff;font-size:19px;font-weight:700;line-height:1.4;min-width:135px}
 .resource-icon{width:23px;height:23px;flex-shrink:0}
 .resource-links .resource-link:hover{background:#164d52;color:#fff}
 .resource-link.is-pending{cursor:default}
